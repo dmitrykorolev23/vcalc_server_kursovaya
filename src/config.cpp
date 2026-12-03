@@ -1,3 +1,10 @@
+/**
+ * @file config.cpp
+ * @brief Реализация разбора параметров командной строки.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/config.h"
 
 #include <cerrno>

@@ -1,3 +1,10 @@
+/**
+ * @file logger.cpp
+ * @brief Реализация записи журнала ошибок.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/logger.h"
 
 #include <chrono>

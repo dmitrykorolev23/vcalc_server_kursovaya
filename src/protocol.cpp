@@ -1,3 +1,10 @@
+/**
+ * @file protocol.cpp
+ * @brief Реализация функций двоичного TCP-протокола.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/protocol.h"
 
 #include <sys/socket.h>

@@ -1,3 +1,10 @@
+/**
+ * @file user_database.cpp
+ * @brief Реализация загрузки базы клиентов.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/user_database.h"
 
 #include <cctype>

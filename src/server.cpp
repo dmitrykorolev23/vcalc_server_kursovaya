@@ -1,3 +1,10 @@
+/**
+ * @file server.cpp
+ * @brief Реализация управления слушающим TCP-сокетом.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/server.h"
 
 #include "vcalc/protocol.h"

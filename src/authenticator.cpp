@@ -1,3 +1,10 @@
+/**
+ * @file authenticator.cpp
+ * @brief Реализация формирования соли и проверки SHA-256.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/authenticator.h"
 
 #include <cryptopp/hex.h>

@@ -1,3 +1,10 @@
+/**
+ * @file vector_calculator.cpp
+ * @brief Реализация вычисления насыщенной суммы вектора.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/vector_calculator.h"
 
 #include <limits>

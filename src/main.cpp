@@ -1,3 +1,17 @@
+/**
+ * @file main.cpp
+ * @brief Точка входа и главный цикл TCP-сервера.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ *
+ * @mainpage Документация TCP-сервера vcalc
+ *
+ * Сервер принимает TCP-подключения, выполняет аутентификацию по схеме
+ * SHA-256(SALT16 || PASSWORD), вычисляет суммы векторов int16_t и записывает
+ * ошибки в журнал. Для завершения работы корректно обрабатываются сигналы
+ * SIGINT и SIGTERM.
+ */
 #include "vcalc/client_session.h"
 #include "vcalc/config.h"
 #include "vcalc/logger.h"
@@ -62,6 +76,12 @@ std::string peerAddress(int socket) {
 
 }
 
+/**
+ * @brief Запускает сервер и управляет главным циклом обработки подключений.
+ * @param argc Количество параметров командной строки.
+ * @param argv Массив параметров командной строки.
+ * @return 0 при нормальном завершении, ненулевой код при критической ошибке.
+ */
 int main(int argc, char* argv[]) {
     vcalc::Config config;
     try {

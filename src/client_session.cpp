@@ -1,3 +1,10 @@
+/**
+ * @file client_session.cpp
+ * @brief Реализация обслуживания одной клиентской TCP-сессии.
+ * @author Королев Д.А.
+ * @version 1.0
+ * @date 2026
+ */
 #include "vcalc/client_session.h"
 
 #include "vcalc/protocol.h"
